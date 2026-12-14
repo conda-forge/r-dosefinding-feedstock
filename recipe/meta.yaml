@@ -3,7 +3,7 @@
 
 package:
   name: r-dosefinding
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 165484e5731935d5537474ce67b0c1f06561bc9d8bc17db8777e0f2798083942
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
